@@ -59,14 +59,6 @@
 
 ## 🌟 Projetos em destaque
 
-### 🚀 Aplicações e Sistemas
-
-| Projeto | Descrição | Status |
-|---------|-----------|--------|
-| 🤖 **[SkillMap + DevProof](https://github.com/roberta2020raa/skillmap-devproof)** | Sistema de agentes de IA em desenvolvimento para mapeamento de competências profissionais e análise de evidências técnicas em repositórios GitHub. | 🟡 Em desenvolvimento |
-| 🚗 **[DriveFlow®](https://github.com/roberta2020raa/driveFlow)** | Sistema de gestão financeira para motoristas, desenvolvido a partir de uma necessidade real, com foco no acompanhamento de ganhos, despesas e indicadores financeiros. | 🟡 Em desenvolvimento |
-| 🔐 **[Formulário Full Stack](https://github.com/roberta2020raa/Formulario-fullStack)** | Sistema de cadastro de usuários com API REST, persistência de dados em SQLite, validações, tratamento de erros e proteção de senhas com bcrypt. | 🟡 Em evolução |
-
 ### 🌐 Projetos Web Publicados
 
 | Projeto | Descrição | Status | Demonstração |
@@ -74,6 +66,14 @@
 | 🌦️ **[App Meteorológico](https://github.com/roberta2020raa/app-meteorologico)** | Aplicação meteorológica integrada à API OpenWeather, com interface dinâmica, representação visual das condições climáticas, back-end Node.js e mecanismos de segurança. | 🟢 Em produção | [🌐 Acessar aplicação](https://app-meteorologico.vercel.app/) |
 | 🌐 **[Portfólio](https://github.com/roberta2020raa/nova-landing-page)** | Portfólio profissional desenvolvido do zero utilizando HTML, CSS e JavaScript, apresentando minha trajetória, habilidades e projetos. | 🟢 Publicado | [🌐 Acessar portfólio](https://roberta2020raa.github.io/nova-landing-page/) |
 | 📍 **[Busca CEP Brasil](https://github.com/roberta2020raa/busca-cep-brasil)** | Aplicação web para consulta de endereços brasileiros por CEP, com integração de API e apresentação dinâmica dos resultados. | 🟢 Publicado | [🌐 Acessar aplicação](https://roberta2020raa.github.io/busca-cep-brasil/) |
+
+### 🚀 Aplicações e Sistemas
+
+| Projeto | Descrição | Status |
+|---------|-----------|--------|
+| 🤖 **[SkillMap + DevProof](https://github.com/roberta2020raa/skillmap-devproof)** | Sistema de agentes de IA em desenvolvimento para mapeamento de competências profissionais e análise de evidências técnicas em repositórios GitHub. | 🟡 Em desenvolvimento |
+| 🚗 **[DriveFlow®](https://github.com/roberta2020raa/driveFlow)** | Sistema de gestão financeira para motoristas, desenvolvido a partir de uma necessidade real, com foco no acompanhamento de ganhos, despesas e indicadores financeiros. | 🟡 Em desenvolvimento |
+| 🔐 **[Formulário Full Stack](https://github.com/roberta2020raa/Formulario-fullStack)** | Sistema de cadastro de usuários com API REST, persistência de dados em SQLite, validações, tratamento de erros e proteção de senhas com bcrypt. | 🟡 Em evolução |
 
 ---
 
