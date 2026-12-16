@@ -63,7 +63,7 @@
 
 | Projeto | Descrição | Status |
 |---------|-----------|--------|
-| 🌦️ **[App Meteorológico](https://github.com/roberta2020raa/app-meteorologico)** | Aplicação meteorológica integrada à API OpenWeather, com interface dinâmica, representação visual das condições climáticas, back-end Node.js e mecanismos de segurança. | 🟡 Pré-produção |
+| 🌦️ **[App Meteorológico](https://github.com/roberta2020raa/app-meteorologico)** | Aplicação meteorológica integrada à API OpenWeather, com interface dinâmica, representação visual das condições climáticas, back-end Node.js e mecanismos de segurança. | 🟢 Em produção — [🌐 Acessar aplicação](https://app-meteorologico.vercel.app/) |
 | 🚗 **[DriveFlow®](https://github.com/roberta2020raa/driveFlow)** | Sistema de gestão financeira para motoristas, desenvolvido a partir de uma necessidade real, com foco no acompanhamento de ganhos, despesas e indicadores financeiros. | 🟡 Em desenvolvimento |
 | 🔐 **[Formulário Full Stack](https://github.com/roberta2020raa/Formulario-fullStack)** | Sistema de cadastro de usuários com API REST, persistência de dados em SQLite, validações, tratamento de erros e proteção de senhas com bcrypt. | 🟡 Em evolução |
 
